@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Phishing URL Analyzer — defensive educational tool by Cyber with Saif.
+"""Phishing URL Analyzer — defensive educational tool by Cyberwithsaif.
 
 Scores a URL for common phishing indicators. It never visits the URL.
 Usage: python3 phishing_url_analyzer.py <url> [more urls...]

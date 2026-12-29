@@ -1,6 +1,6 @@
 # Phishing URL Analyzer
 
-**Cyber with Saif** — by Saif Khan, cybersecurity educator.
+**Cyberwithsaif** — by Saif Khan, cybersecurity educator.
 Instagram: [@cyberwithsaif](https://www.instagram.com/cyberwithsaif/) · DM **SOC** for training enquiries.
 
 A defensive, educational Python tool that scores a URL for common phishing
